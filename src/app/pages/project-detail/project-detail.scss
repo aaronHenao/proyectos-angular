@@ -1,0 +1,156 @@
+.projectSection,
+.taskFormSection {
+  width: 100%;
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.projectSection h1 {
+  color: #fea667;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.projectSection p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  word-break: break-word;
+}
+
+.projectSection button {
+  background: #fea667;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 0.5rem;
+  transition: background 0.2s;
+
+  &:hover {
+    background: #f4d092;
+    color: #fea667;
+  }
+
+  &:disabled {
+    background: #bdbdbd;
+    cursor: not-allowed;
+  }
+}
+
+.taskFormSection form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0 auto;
+}
+
+.taskFormSection label {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: #0c5149;
+}
+
+.taskFormSection input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: "Rubik";
+  margin-bottom: 1rem;
+}
+
+.taskFormSection button {
+  background: #fea667;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 0.5rem;
+  transition: background 0.2s;
+
+  &:hover {
+    background: #f4d092;
+    color: #fea667;
+  }
+
+  &:disabled {
+    background: #bdbdbd;
+    cursor: not-allowed;
+  }
+}
+
+.taskListSection {
+  width: 100%;
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  div {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    gap: 1rem;
+    align-items: center;
+    margin-top: 1rem;
+    border-radius: 8px;
+  }
+
+  h2 {
+    color: #fea667;
+    font-size: 1.1rem;
+    margin: 10px;
+    word-break: break-word;
+    text-align: left;
+    
+  }
+
+  button {
+    background: #fea667;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 0.5rem;
+    transition: background 0.2s;
+
+    &:hover {
+      background: #f4d092;
+      color: #fea667;
+    }
+
+    &:disabled {
+      background: #bdbdbd;
+      cursor: not-allowed;
+    }
+  }
+
+  p {
+    color: #1976d2;
+    font-size: 1rem;
+    margin-top: 2rem;
+    text-align: center;
+    word-break: break-word;
+  }
+}

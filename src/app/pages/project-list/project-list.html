@@ -1,0 +1,44 @@
+<app-navbar></app-navbar>
+<section>
+    <h1>Proyectos</h1>
+    <button (click)="openForm()">Crear nuevo proyecto</button>
+</section>
+
+@if(formOpen){
+    <section>
+        <div class="formProject">
+            <form [formGroup]="projectForm">
+                <label for="name">Nombre del proyecto</label>
+                <input id="name" type="text" formControlName="name">
+                <label for="description">Descripción del proyecto</label>
+                <textarea name="description" id="description" formControlName="description"></textarea>
+                <button (click)="addProject()" [disabled]="projectForm.invalid">Guardar</button>
+            </form>
+        </div>
+    </section>
+
+} @else{
+
+    @if(projectList.length > 0){
+
+        <section>
+        
+            @for(project of projectList; track $index){
+                <div class="showProjects">
+                    <h3>{{project.id}}</h3>
+                    <h3>{{project.name}}</h3>
+                    <p>{{project.description}}</p>
+                    <diV>
+                        <button [routerLink]="`/proyecto/${project.id}`">Detalles</button>
+                        <button (click)="deleteProject(project.id)">Eliminar</button>
+                    </diV>
+                </div>
+            }
+        </section>
+    } @else{
+        <section>
+            <p>Aún no tienes proyectos</p>
+        </section>
+    }
+}
+

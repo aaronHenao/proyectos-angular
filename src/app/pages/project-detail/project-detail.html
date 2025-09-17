@@ -1,0 +1,33 @@
+<app-navbar></app-navbar>
+<section class="projectSection">
+    <h1>{{project?.name}}</h1>
+    <p>{{project?.description}}</p>
+    <button (click)="createTask()">Crear tarea</button>
+</section>
+
+@if(formOpen){
+<section class="taskFormSection">
+    <form [formGroup]="taskForm">
+        <label for="name">Nombre de la tarea: </label>
+        <input id="name" type="text" formControlName="name">
+        <button (click)="addTask(project?.id ?? 0, taskForm.get('name')?.value)">Agregar tarea</button>
+    </form>
+</section>
+}@else{
+<section class="taskListSection">
+    @if((project?.tasks?.length ?? 0) > 0){
+    <div>
+        @for(task of project?.tasks; track $index){
+        <h2>{{task.name}}</h2>
+        @if(!task.isComplete){
+        <button type="button" (click)="completeTask(project?.id ?? 0, task.id)">Completar</button>
+        } @else {
+        <button type="button" (click)="deleteTask(project?.id ?? 0, task.id)">Eliminar tarea</button>
+        }
+        }
+    </div>
+    } @else {
+    <p>Este proyecto no tiene tareas</p>
+    }
+</section>
+}

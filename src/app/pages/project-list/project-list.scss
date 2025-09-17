@@ -1,0 +1,126 @@
+section {
+  width: 100%;
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  color: #fea667;
+  margin-bottom: 1.5rem;
+}
+
+button {
+  background: #fea667;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 0.5rem;
+  transition: background 0.2s;
+
+  &:hover {
+    background: #f4d092;
+    color: #fea667;
+  }
+
+  &:disabled {
+    background: #bdbdbd;
+    cursor: not-allowed;
+  }
+}
+
+form {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0 auto;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: "Rubik";
+  margin-bottom: 1rem;
+}
+
+textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+.formProject {
+  margin-bottom: 1.5rem;
+  width: 100%;
+  background: #fcf7d7;
+  border-radius: 4px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+h3 {
+  margin: 0.5rem 0;
+  color: #1976d2;
+}
+
+p {
+  margin: 0.5rem 0 1rem 0;
+  color: #333;
+}
+
+.showProjects {
+  display: grid;
+  grid-template-columns: 80px 1fr 2fr 150px;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 1rem;
+  background: #fcf7d7;
+  border-radius: 4px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  width: 850px;         
+  min-width: 850px;     
+  max-width: 850px;     
+  box-sizing: border-box;
+  justify-items: center;
+}
+
+.showProjects p {
+  word-break: break-word;
+  white-space: normal;
+  overflow-wrap: break-word;
+  hyphens: auto;
+  margin: 0;
+}
+
+.showProjects > :first-child {
+  border-right: 2px solid rgba(25, 118, 210, 0.2); // Color suave y acorde al tema
+  padding-right: 10px;
+}
+
+.showProjects h3{
+    font-size: medium;
+    word-break: break-word;
+    white-space: normal;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    margin: 0;
+    color: #fea667;
+}
